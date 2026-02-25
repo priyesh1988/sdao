@@ -1,4 +1,4 @@
-# 🚀 SDAO v5 — High-Availability AWS Control Plane
+# 🚀 SDAO — High-Availability AWS Control Plane
 
 > Software-Defined AWS Orchestrator with Drift Detection, HA, Observability
 
