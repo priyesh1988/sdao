@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sdao
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: sdao
+  template:
+    metadata:
+      labels:
+        app: sdao
+    spec:
+      containers:
+        - name: sdao
+          image: yourrepo/sdao:latest
+          ports:
+            - containerPort: 8080
+            - containerPort: 2112
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: sdao
+spec:
+  selector:
+    app: sdao
+  ports:
+    - port: 80
+      targetPort: 8080

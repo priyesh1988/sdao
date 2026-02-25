@@ -1,0 +1,14 @@
+{
+  "title": "SDAO Observability",
+  "panels": [
+    {
+      "type": "graph",
+      "title": "Reconcile Rate",
+      "targets": [
+        {
+          "expr": "sdao_reconcile_total"
+        }
+      ]
+    }
+  ]
+}
